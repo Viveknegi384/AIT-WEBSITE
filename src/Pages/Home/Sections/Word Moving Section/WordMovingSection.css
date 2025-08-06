@@ -1,0 +1,21 @@
+
+@keyframes moveit
+{
+  0%
+  {
+    transform: translateX(0);
+  }
+  100%
+  {
+    transform: translateX(-100%);
+  }
+}
+.moving-text {
+    color: white;
+    font-size: 14px;
+    font-weight: medium; 
+    text-align: justify;
+    white-space: nowrap;
+    animation: moveit 50s linear infinite;
+  }
+  

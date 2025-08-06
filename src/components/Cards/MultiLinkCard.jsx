@@ -1,0 +1,35 @@
+import React from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { Link } from "react-router-dom";
+
+const MultiLinkCard = ({ items, heading, HeadingColor }) => {
+  return (
+    <div className="mb-4">
+      <div
+        className={`shadow-box_shadow py-2 px-4  rounded-2xl font-medium mb-6 text-base `}
+      >
+        {heading && (
+          <h2 className={`${HeadingColor} font-semibold text-xl`}>{heading}</h2>
+        )}
+        {items.map((item, id) => (
+          <div key={id} className="py-3">
+            <FontAwesomeIcon
+              icon="fa-solid fa-link"
+              style={{ color: "#0c2695" }}
+              className="hover:cursor-pointer  mt-1 mr-2"
+            />
+            <Link
+              to={item.link}
+              className="text-blue-500 hover:text-blue-700"
+              target="_blank"
+            >
+              {item.name}
+            </Link>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default MultiLinkCard;

@@ -1,0 +1,225 @@
+import {
+  AACMinutesNov2023,
+  AACMINUTESOFMEETINGAUG2019,
+  AACMINUTESOFMEETINGMay2021,
+  AACMINUTESOFMEETINGMay2022,
+  AACMINUTESOFMEETINGOct2021,
+  AACMINUTESOFMEETINGSEP2020,
+  AACMINUTESOFMEETINGSep2022,
+  AACMINUTESOFMEETINGFEB2018,
+  AACMINUTESOFMEETINGMAR2019,
+  AACMINUTESOFMEETINGOCT2018,
+  AACMinutesOfMeeting10April2024,
+  AACMINUTESOFMEETING19MAY2023,
+  DepartmentMOM09Aug2023,
+  DepartmentMOM11Oct2023,
+  DepartmentMOM12thAugust2022,
+  DepartmentMOM13Sep2023,
+  DepartmentMOM19May2023,
+  DepartmentMOM28thJuly2022,
+  DepartmentMOM3Mar2023,
+  DepartmentMOM8thJuly2022,
+  DEPTMinutesOfMeeting02Nov2021,
+  DEPTMinutesOfMeeting07Feb2022,
+  DEPTMinutesOfMeeting11Mar2022,
+  DEPTMinutesOfMeeting22Dec2021,
+  DEPTMinutesOfMeeting09Jun2021,
+  DEPTMinutesOfMeeting18Apr2022,
+  DEPTMinutesOfMeeting18Oct2022,
+  DEPTMinutesOfMeeting30Sep2020,
+  DeptMinutesOfMeeting6thDec2022,
+  DEPTMinutesOfMeeting08Jan2021,
+  DEPTMinutesOfMeeting12Nov2020,
+  DEPTMinutesOfMeeting15March2021,
+  DEPTMinutesOfMeeting22Jan2021,
+  DEPTMinutesOfMeeting23Oct2020,
+  DEPTMinutesOfMeeting27Nov2020,
+  DEPTMinutesOfMeeting7Sep2021,
+  DeptMOM1Mar2024,
+  DeptMoM27April2023,
+  MinutesOfMeeting10thApril,
+  MoM16thJan2024,
+  MoM6thDec2023,
+  MoMDirectorInteractionOn11Jan2024,
+  MoMWithDirectorJointDirectorAndPrincipal7July2023,
+  MoM19March2024,
+  MoM9thNov2023,
+} from "../../../../public/files/departments/IT/AAC & Dept/index";
+
+const aacmeetingdata = [
+  {
+    year: "2023-24",
+    month: "April 2024",
+    link: AACMinutesOfMeeting10April2024,
+  },
+  {
+    year: "2022-23",
+    month: "May 2023",
+    link: AACMINUTESOFMEETING19MAY2023,
+  },
+  {
+    year: "2022-23",
+    month: "Sep 2022",
+    link: AACMINUTESOFMEETINGSep2022,
+  },
+  {
+    year: "2021-22",
+    month: "May 2022",
+    link: AACMINUTESOFMEETINGMay2022,
+  },
+  {
+    year: "2021-22",
+    month: "Oct 2021",
+    link: AACMINUTESOFMEETINGOct2021,
+  },
+  {
+    year: "2020-21",
+    month: "May 2021",
+    link: AACMINUTESOFMEETINGMay2021,
+  },
+  {
+    year: "2020-21",
+    month: "Sep 2020",
+    link: AACMINUTESOFMEETINGSEP2020,
+  },
+  {
+    year: "2019-20",
+    month: "Aug 2019",
+    link: AACMINUTESOFMEETINGAUG2019,
+  },
+  {
+    year: "2018-19",
+    month: "Mar 2019",
+    link: AACMINUTESOFMEETINGMAR2019,
+  },
+  {
+    year: "2018-19",
+    month: "Oct 2018",
+    link: AACMINUTESOFMEETINGOCT2018,
+  },
+  {
+    year: "2017-18",
+    month: "Feb 2018",
+    link: AACMINUTESOFMEETINGFEB2018,
+  },
+];
+
+const aacdeptdata = [
+  {
+    year: "2023-24",
+    month: "16 Jan 2024",
+    link: MoM16thJan2024,
+  },
+  {
+    year: "2023-24",
+    month: "06 Dec 2023",
+    link: MoM6thDec2023,
+  },
+  {
+    year: "2023-24",
+    month: "9 Nov 2023",
+    link: MoM9thNov2023,
+  },
+  {
+    year: "2023-24",
+    month: "11 Oct 2023",
+    link: DepartmentMOM11Oct2023,
+  },
+  {
+    year: "2023-24",
+    month: "13 Sep 2023",
+    link: DepartmentMOM13Sep2023,
+  },
+  {
+    year: "2023-24",
+    month: "09 Aug 2023",
+    link: DepartmentMOM09Aug2023,
+  },
+  {
+    year: "2023-24",
+    month: "7 Jul 2023",
+    link: MoMWithDirectorJointDirectorAndPrincipal7July2023,
+  },
+  {
+    year: "2022-23",
+    month: "19 May 2023",
+    link: DepartmentMOM19May2023,
+  },
+  {
+    year: "2022-23",
+    month: "27 Apr 2023",
+    link: DeptMoM27April2023,
+  },
+  {
+    year: "2022-23",
+    month: "3 Mar 2023",
+    link: DepartmentMOM3Mar2023,
+  },
+  {
+    year: "2022-23",
+    month: "6 Dec 2022",
+    link: DeptMinutesOfMeeting6thDec2022,
+  },
+  {
+    year: "2022-23",
+    month: "18 Oct 2022",
+    link: DEPTMinutesOfMeeting18Oct2022,
+  },
+  {
+    year: "2022-23",
+    month: "12 Aug 2022",
+    link: DepartmentMOM12thAugust2022,
+  },
+  {
+    year: "2022-23",
+    month: "28 Jul 2022",
+    link: DepartmentMOM28thJuly2022,
+  },
+  {
+    year: "2022-23",
+    month: "8 Jul 2022",
+    link: DepartmentMOM8thJuly2022,
+  },
+  {
+    year: "2021-22",
+    month: "18 Apr 2022",
+    link: DEPTMinutesOfMeeting18Apr2022,
+  },
+  {
+    year: "2021-22",
+    month: "11 Mar 2022",
+    link: DEPTMinutesOfMeeting11Mar2022,
+  },
+  {
+    year: "2021-22",
+    month: "7 Feb 2022",
+    link: DEPTMinutesOfMeeting07Feb2022,
+  },
+  {
+    year: "2021-22",
+    month: "22 Dec 2021",
+    link: DEPTMinutesOfMeeting22Dec2021,
+  },
+  {
+    year: "2021-22",
+    month: "2 Nov 2021",
+    link: DEPTMinutesOfMeeting02Nov2021,
+  },
+  {
+    year: "2021-22",
+    month: "7 Sep 2021",
+    link: DEPTMinutesOfMeeting7Sep2021,
+  },
+  {
+    year: "2021-22",
+    month: "9 Jun 2021",
+    link: DEPTMinutesOfMeeting09Jun2021,
+  },
+  {
+    year: "2020-21",
+    month: "15 Mar 2021",
+    link: DEPTMinutesOfMeeting15March2021,
+  },
+];
+
+export { aacdeptdata, aacmeetingdata };
